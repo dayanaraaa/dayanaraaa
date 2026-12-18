@@ -2,17 +2,13 @@
 <h1 align="center">About me </h1>
   
 <p align="center">
-Data Science student from Durham University with a Bachelor of Science in biology and research experience in protein sequence analysis, machine learning, and structural bioinformatics.
-
-<p align="center">
-  I focus on computational approaches to biological data. Combining data analysis, machine learning, and biology while creating a reproducible data analysis workflow.
-Most of my work focuses on bioinformatics & data science, but I also minored in Social Media Marketing and E-commerce Analytics, so I plan to share projects from those areas in the future.
+I'm a Data Science graduate from Durham University, with a BSc in Biology and research experience spanning protein sequence analysis, machine learning and structural bioinformatics.
 </p>
 
 <h2 align="center">Current Project</h2>
 
 <p align="center">
-Dissertation project: I evaluated two classification approaches, Logistic Regression and Random Forest, to predict PCuAC presence from NirK features and vice versa. Results showed that NirK sequence composition predicts PCuAC presence substantially better than PCuAC composition predicts NirK presence (Random Forest ROC-AUC 0.938 vs 0.848; F1 0.728 vs 0.325). Stress-testing these outcomes through genus-grouped validation showed that the stronger Model A signal is partly lineage-dependent but remains well above baseline in unseen genera, suggesting that co-occurrence is reflected in a distributed combination of weak sequence features rather than any one specific diagnostic marker.
+Asthma genes| Analysis of public airway gene data that splits asthma patients into Type 2-high and Type 2-low groups, and shows why the low group is so hard to detect.
 
 </p>
 
